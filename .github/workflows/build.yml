@@ -24,7 +24,7 @@ jobs:
           unzip -q lisanak-v6.zip
           cd lisanak-v6
           mkdir -p build/ci/test build/ci/classes build/ci/dex build/ci/gen
-          javac -encoding UTF-8 -d build/ci/test app/src/main/java/com/tdallal/lisanak/Logic.java tests/LogicTest.java
+          javac -encoding UTF-8 -d build/ci/test app/src/main/java/com/tdallal/lisanak/Logic.java app/src/main/java/com/tdallal/lisanak/Placement.java app/src/main/java/com/tdallal/lisanak/Curriculum.java app/src/main/java/com/tdallal/lisanak/Grammar.java app/src/main/java/com/tdallal/lisanak/Speaking.java app/src/main/java/com/tdallal/lisanak/BigContent.java tests/LogicTest.java
           java -cp build/ci/test LogicTest
           "$BT/aapt2" compile --dir app/src/main/res -o build/ci/res.zip
           "$BT/aapt2" link -o build/ci/base.apk -I "$AJ" --manifest app/src/main/AndroidManifest.xml \
