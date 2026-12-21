@@ -9,7 +9,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - run: unzip -q lisanak-v6.zip && bash lisanak-v6/build-ci.sh
+      - run: unzip -q lisanak-v6.zip && cd lisanak-v6 && bash build-ci.sh
+
       - uses: actions/upload-artifact@v4
         with:
           name: lisanak-v6-apk
